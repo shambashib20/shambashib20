@@ -134,9 +134,21 @@
 
 ![FedEx](https://img.shields.io/badge/FedEx-%234D148C.svg?style=for-the-badge&logo=fedex&logoColor=white)&emsp;
 ![UPS](https://img.shields.io/badge/UPS-%23351C15.svg?style=for-the-badge&logo=ups&logoColor=FFB500)&emsp;
+![UPS MI](https://img.shields.io/badge/UPS%20Mail%20Innovations-%23351C15.svg?style=for-the-badge&logo=ups&logoColor=FFB500)&emsp;
+![USPS](https://img.shields.io/badge/USPS-%23004B87.svg?style=for-the-badge&logo=usps&logoColor=white)&emsp;
+![DHL](https://img.shields.io/badge/DHL-%23FFCC00.svg?style=for-the-badge&logo=dhl&logoColor=D40511)&emsp;
+![DHL eCommerce](https://img.shields.io/badge/DHL%20eCommerce-%23D40511.svg?style=for-the-badge&logo=dhl&logoColor=FFCC00)&emsp;
 ![Amazon](https://img.shields.io/badge/Amazon-%23FF9900.svg?style=for-the-badge&logo=amazon&logoColor=white)&emsp;
 ![DoorDash](https://img.shields.io/badge/DoorDash-%23FF3008.svg?style=for-the-badge&logo=doordash&logoColor=white)&emsp;
-![Shipstation](https://img.shields.io/badge/Shipstation-%2301B6F5.svg?style=for-the-badge&logo=shipstation&logoColor=white)
+![Ontrac](https://img.shields.io/badge/Ontrac-%2300843D.svg?style=for-the-badge&logoColor=white)&emsp;
+![Maersk](https://img.shields.io/badge/Maersk-%2342B0D5.svg?style=for-the-badge&logoColor=white)&emsp;
+![Hapag Lloyd](https://img.shields.io/badge/Hapag--Lloyd-%23F47920.svg?style=for-the-badge&logoColor=white)&emsp;
+![GOFO](https://img.shields.io/badge/GOFO-%230066CC.svg?style=for-the-badge&logoColor=white)&emsp;
+![TForce](https://img.shields.io/badge/TForce%20Freight-%23E31837.svg?style=for-the-badge&logoColor=white)&emsp;
+![Cargo AI](https://img.shields.io/badge/Cargo%20AI-%23003087.svg?style=for-the-badge&logoColor=white)&emsp;
+![GLS](https://img.shields.io/badge/GLS-%23009900.svg?style=for-the-badge&logoColor=white)&emsp;
+![SwiftX](https://img.shields.io/badge/SwiftX-%236B21A8.svg?style=for-the-badge&logoColor=white)&emsp;
+![Shipstation](https://img.shields.io/badge/Shipstation-%2301B6F5.svg?style=for-the-badge&logoColor=white)
 
 ### 💳 Payment & Platform APIs
 
