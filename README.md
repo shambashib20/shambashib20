@@ -1,41 +1,69 @@
 ![Header](https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png)
 
-<!-- ![Header](https://github.com/shambashib20/shambashib20/blob/ce21de7542bc9c082c1dce3797f629ddd0f4d59e/header.png) -->
-
-# Hello Github users around the World <img src= "https://media2.giphy.com/media/Lm5hxmmI6ucOQGfjKj/giphy.gif?cid=6c09b952o9xti0m387z597k2xqipch3qmqjydym98oef87ve&rid=giphy.gif&ct=s" width= "30" height= "30"> <img src= "https://media.tenor.com/images/2adfe94e69139f3e22623b61d375a7a7/tenor.gif" width= "30" height= "30">
+# Hello Github users around the World <img src="https://media2.giphy.com/media/Lm5hxmmI6ucOQGfjKj/giphy.gif?cid=6c09b952o9xti0m387z597k2xqipch3qmqjydym98oef87ve&rid=giphy.gif&ct=s" width="30" height="30"> <img src="https://media.tenor.com/images/2adfe94e69139f3e22623b61d375a7a7/tenor.gif" width="30" height="30">
 
 <a href="https://www.shambashib.in/">
  <img src="https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="My Portfolio"/></a>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=muli&color=F70505&vCenter=true&lines=Hi!+I'm+Shambashib!;I+am+a+Web+Developer;A+cyber+security+enthusiast!;Have+a+curiosity+to+learn+new+things!;Interested+in+Product+Designing;Fond+of+Sports!;A+Culer+by+heart!)](https://git.io/typing-svg)
-
-<!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Architects+Daughter&color=%23008080&lines=Hi!+Its'+Shambashib;I'm+a+Web+Developer!;I'm+a+CRAZY+football+fan!;And+working+on+my+chess+skills+XD!)](https://git.io/typing-svg) -->
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=muli&color=F70505&vCenter=true&lines=Hi!+I'm+Shambashib!;Forward+Deployed+Engineer+%40+Batchship;Full+Stack+Developer+(4+YOE);Building+carrier+integrations+at+scale!;React+%7C+Node.js+%7C+TypeScript+%7C+AWS;Cross-border+collaborator+%F0%9F%8C%8D)](https://git.io/typing-svg)
 
 <img src="https://profile-counter.glitch.me/shambashib20/count.svg">
 <br>
 <br>
 
-# Work Experience
+## 🚀 About Me
 
-|      💼 Designation      |                                            🏢Organization                                             |      ⏰Timeline       |
-| :----------------------: | :---------------------------------------------------------------------------------------------------: | :-------------------: |
-| 💻 Software Developer   |                                     [@mindwebs](https://mindwebs.org/)                                 | July 2024 - February 2025  |
-| 💻 Trainee Software Developer   |                                     [@Fortmindz](https://fortmindz.com/)                           | September 2022 - Februrary 2024  |
-| 💻 Software Developer Intern  |                                     [@IEMA](https://iemlabs.com)                                      | July 2022 - August 2022  |
-| 💻 Web Developer Intern  |                                     [@IEMA](https://iemlabs.com)                                      | April 2022 - June 2022  |
-| 💻 Web Developer Intern  |                        [@Docccita](https://www.linkedin.com/company/docccita)                         |  Nov 2021 - Feb 2022  |
-| 🙇‍♂️ Cyber Security Intern | [@Gurugram Police Cyber Cell](https://drive.google.com/file/d/1UqcIPQTU-kRjzs-9qdYUQ49D-Fo4jIIG/view) | June 2021 - July 2021 |
+> **Forward Deployed Engineer** at **Batchship Inc** (US · China · Remote) with **4+ years** of full-stack experience across MERN, carrier API integrations, and cross-border product delivery. I build scalable systems, automate freight and logistics workflows, and ship production-grade features across US and international markets.
 
-<!-- ## Achievements
+---
 
--  Web Developer Intern at IEMA Research and Developement Ltd.
--  Cybersecurity Intern at Gurugram Police Cyber Cell
-- 💻 Front End Developement Intern at Docccita
-- ✌️ Open Source contributor at Swift Code of Summer 2021, GirlScript Summer of Code '21 and GirlScript Winter of Code '21.
-- 🧑‍🔬 Exhibitor at West Bengal State Science Expo 2020 -->
+## 💼 Work Experience
 
-<br>
-<br>
+| Designation | Organization | Timeline |
+|:-----------:|:-------------:|:--------:|
+| 🌍 **Forward Deployed Engineer** | Batchship Inc | Oct 2025 - Present |
+| 💻 **Full Stack Developer** | MR Group of Colleges & Hospitals (ETC Digital) | July 2024 - Sept 2025 |
+| 💻 **Full Stack Developer** | Plutonapps (Formerly WhiteRose Labs) | Mar 2024 - June 2024 |
+| 💻 **Software Developer (MERN Stack)** | [Fortmindz Pvt Ltd](https://fortmindz.com/) | Sept 2022 - Feb 2024 |
+
+---
+
+### 🌍 Batchship Inc — Forward Deployed Engineer *(Oct 2025 – Present)*
+> *USA · China · Remote*
+
+- 🤝 Embedded **client-facing technical point of contact** for **50+ e-commerce and freight clients**, running requirement gathering and MOM sessions and translating operational needs into engineering fixes
+- 🔗 Architected and integrated **RESTful APIs from 8+ third-party shipping carriers** — FedEx, UPS, USPS, Amazon, DoorDash, TForce, Cargo Ai, GLS, SwiftX, and Ontrac — reducing label generation turnaround by **40%**
+- 🚀 Owned **end-to-end go-live delivery** for DoorDash, TForce, and Cargo Ai integrations — sandbox-to-production rollout, API payload debugging, and stakeholder sign-off tracked via Jira and Confluence
+- 📦 Pioneered **LTL freight quote generation** and **Shipstation integration pipelines**, automating order fulfillment workflows from TikTok Shop storefronts for **50+ clients**
+- 🌐 Ran weekly **UPS & DHL Express reconciliation** and delivered across **Agile/Scrum** sprints; cross-border collaboration via Jira, WeChat, and Lark (Feishu)
+
+---
+
+### 🏥 MR Group of Colleges & Hospitals (ETC Digital) — Full Stack Developer *(July 2024 – Sept 2025)*
+> *Kolkata, India*
+
+- 🏗️ Designed and launched **ETC Promotion**, a multi-tenant CRM using Node.js, Express.js, MongoDB with RBAC, managing **10,000+ leads** and reaching **50+ DAU** within the first month
+- 📲 Integrated **Facebook Meta Marketing APIs** and **Twilio WhatsApp API** for automated lead ingestion and outreach — improved follow-up rate by **15%**, reduced manual entry by **80%**
+- 🔮 **Side Project – AstroBook**: Founded and architected a full-stack astrology consultation platform (React Native/Expo, Fastify, Drizzle ORM, PostgreSQL) with a Vite/React admin panel for astrologer verification
+- 💳 Built multi-variant service booking, Agora live video sessions, and a **70/30 monthly payout model** integrating Razorpay and Cashfree; added Google OAuth and WhatsApp OTP authentication
+
+---
+
+### 🏔️ Plutonapps (Formerly WhiteRose Labs) — Full Stack Developer *(Mar 2024 – June 2024)*
+> *Kolkata, India · Contractual*
+
+- 🇳🇴 Developed **Pitch40**, a Nordic startup-investor matchmaking platform for the Norwegian market, built using React.js, Node.js, and TypeScript
+- 🤖 Conceived **AI-powered pitch deck generation tools** that enhanced presentation quality and narrative clarity, enabling **100+ startups** to successfully close funding rounds with a **50% higher investor conversion rate**
+
+---
+
+### 🏢 Fortmindz Pvt Ltd — Software Developer (MERN Stack Specialist) *(Sept 2022 – Feb 2024)*
+> *Kolkata, India*
+
+- 📱 Collaborated on **5+ production-grade mobile applications** using the MERN stack (MongoDB, Express.js, React Native, Node.js), serving **2,000+ recurring customers** with **99.5% uptime**
+- 📈 Spearheaded client onboarding of **2,000+ users** and drove **100+ Google Play Store downloads** within the first quarter for a US-based client, contributing to a **25% increase in monthly active users**
+
+---
 
 <p align="left">
   <a>
@@ -45,44 +73,94 @@
   </a>
 </p>
 
-<!-- ![Shambashib's Github Stats](https://github-readme-stats.vercel.app/api?username=shambashib20&count_private=true&show_icons=true&theme=dark) -->
-
 [![trophy](https://github-profile-trophy.vercel.app/?username=shambashib20&theme=darkhub)](https://github.com/shambashib20/github-profile-trophy)
 
-# Languages
+---
 
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)&emsp;
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)&emsp;
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)&emsp;
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-<br>
-<br>
+## 🛠️ Tech Stack
 
-# Technologies
+### 💬 Programming Languages
 
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)&emsp;
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)&emsp;
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+
+### 🎨 Frontend
+
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)&emsp;
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)&emsp;
+![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)&emsp;
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)&emsp;
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)&emsp;
-![JavaScript](https://img.shields.io/badge/javascript-%23F0DB4F.svg?style=for-the-badge&logo=javascript&logoColor=white)&emsp;
-<br>
-
-# Frameworks
-
-![React](https://img.shields.io/badge/react-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=white)&emsp;
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)&emsp;
-
-# Libraries
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)&emsp;
-![Material-UI](https://img.shields.io/badge/material-ui-%23F44336.svg?style=for-the-badge&logo=material-ui&logoColor=white)&emsp;
-![Flutter-UI](https://img.shields.io/badge/flutter-ui-%23F44336.svg?style=for-the-badge&logo=flutter-ui&logoColor=white)&emsp;
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
 
-# Education
-![FreeCodeCamp](https://img.shields.io/badge/Freecodecamp-%23123.svg?&style=for-the-badge&logo=freecodecamp&logoColor=green)&emsp;
-![GeeksForGeeks](https://img.shields.io/badge/GeeksforGeeks-gray?style=for-the-badge&logo=geeksforgeeks&logoColor=35914c)&emsp;
-![Khan Academy](https://img.shields.io/badge/KhanAcademy-%2314BF96.svg?style=for-the-badge&logo=KhanAcademy&logoColor=white)&emsp;
+### ⚙️ Backend
 
-# Socials - Contact Me!
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)&emsp;
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)&emsp;
+![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white)&emsp;
+![REST API](https://img.shields.io/badge/REST%20APIs-%23000000.svg?style=for-the-badge&logo=fastapi&logoColor=white)&emsp;
+![WebSockets](https://img.shields.io/badge/WebSockets-%23010101.svg?style=for-the-badge&logo=socketdotio&logoColor=white)
 
+### 🗄️ Databases
+
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)&emsp;
+![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)&emsp;
+![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)&emsp;
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)&emsp;
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)&emsp;
+![CockroachDB](https://img.shields.io/badge/Cockroach%20Labs-6933FF?style=for-the-badge&logo=Cockroach%20Labs&logoColor=white)
+
+### ☁️ Cloud & DevOps
+
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)&emsp;
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)&emsp;
+![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)&emsp;
+![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)&emsp;
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)&emsp;
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&emsp;
+![CI/CD](https://img.shields.io/badge/CI%2FCD-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+
+### 🔧 Tools & Collaboration
+
+![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)&emsp;
+![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)&emsp;
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)&emsp;
+![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)&emsp;
+![Agile](https://img.shields.io/badge/Agile%2FScrum-%230175C2.svg?style=for-the-badge&logo=scrumalliance&logoColor=white)
+
+### 📦 Carrier & Shipping APIs
+
+![FedEx](https://img.shields.io/badge/FedEx-%234D148C.svg?style=for-the-badge&logo=fedex&logoColor=white)&emsp;
+![UPS](https://img.shields.io/badge/UPS-%23351C15.svg?style=for-the-badge&logo=ups&logoColor=FFB500)&emsp;
+![Amazon](https://img.shields.io/badge/Amazon-%23FF9900.svg?style=for-the-badge&logo=amazon&logoColor=white)&emsp;
+![DoorDash](https://img.shields.io/badge/DoorDash-%23FF3008.svg?style=for-the-badge&logo=doordash&logoColor=white)&emsp;
+![Shipstation](https://img.shields.io/badge/Shipstation-%2301B6F5.svg?style=for-the-badge&logo=shipstation&logoColor=white)
+
+### 💳 Payment & Platform APIs
+
+![Stripe](https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=Stripe&logoColor=white)&emsp;
+![Razorpay](https://img.shields.io/badge/Razorpay-02042B?style=for-the-badge&logo=razorpay&logoColor=3395FF)&emsp;
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white)&emsp;
+![Meta](https://img.shields.io/badge/Meta%20APIs-%231877F2.svg?style=for-the-badge&logo=Meta&logoColor=white)&emsp;
+![PayU](https://img.shields.io/badge/PayU-%2300AEEF.svg?style=for-the-badge&logo=payu&logoColor=white)
+
+---
+
+## 🎓 Education
+
+| Degree | Institution | Year | Score |
+|:------:|:-----------:|:----:|:-----:|
+| 🎓 B.Tech in Computer Science & Engineering | University of Engineering and Management, Kolkata | July 2023 | DGPA: **8.5 / 10.0** |
+| 📚 Higher Secondary (12th Grade) | Methodist School, Dankuni, Hooghly | May 2019 | — |
+
+---
+
+## 📬 Socials — Contact Me!
+
+<a target="_blank" href="https://www.shambashib.in/"><img height="30" src="https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white"></a>
+&emsp;
 <a target="_blank" href="https://www.linkedin.com/in/shambashib"><img height="30" src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 &emsp;
 <a target="_blank" href="https://hashnode.com/@shambashib"><img height="30" src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white"></a>
@@ -92,11 +170,10 @@
 <a target="_blank" href="https://twitter.com/its_shambashib"><img height="30" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white"></a>
 &emsp;
 <a target="_blank" href="mailto:shambashib.interview@gmail.com"><img height="30" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-&emsp;
 
-<!-- ![Metrics](https://metrics.lecoq.io/shambashib20?template=terminal&introduction=1&base.indepth=false&introduction.title=true&config.timezone=Asia%2FCalcutta) -->
+---
 
-### Yo! Look at this snake eating up my contributions! <img src= "https://c.tenor.com/BczFoyx41WoAAAAj/swallowed-the-mighty-ones.gif" width= "30" height= "30"> :
+### Yo! Look at this snake eating up my contributions! <img src="https://c.tenor.com/BczFoyx41WoAAAAj/swallowed-the-mighty-ones.gif" width="30" height="30"> :
 
 ![snake gif](https://github.com/shambashib20/shambashib20/blob/595188e8b709170cc0126b275c32f8a01ceae9f7/github-contribution-grid-snake.gif)
 <br>
