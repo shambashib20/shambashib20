@@ -25,7 +25,13 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shambashib20&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true&rank_icon=github" height="170" />
   &nbsp;&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shambashib20&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shambashib20&theme=tokyo_night" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=shambashib20&theme=tokyo_night" height="170" />
+  &nbsp;&nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=shambashib20&theme=tokyo_night&utcOffset=5.5" height="170" />
 </p>
 
 <p align="center">
