@@ -26,9 +26,7 @@
   <img src="https://raw.githubusercontent.com/shambashib20/shambashib20/master/terminal.svg" alt="Shambashib's Terminal" width="760" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shambashib20&theme=tokyo-night&hide_border=true&area=true&area_color=1e88e5" width="95%" />
-</p>
+
 <br>
 
 ## 🚀 About Me
