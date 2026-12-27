@@ -22,8 +22,15 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F70505&center=true&vCenter=true&width=600&lines=Hi!+I'm+Shambashib+Majumdar!+%F0%9F%91%8B;Forward+Deployed+Engineer+%40+Batchship;Full+Stack+Developer+(4%2B+YOE);Building+carrier+integrations+at+scale!;React+%7C+Node.js+%7C+TypeScript+%7C+AWS;Cross-border+collaborator+%F0%9F%8C%8D" alt="Typing SVG" />
 </p>
 
-<img src="https://profile-counter.glitch.me/shambashib20/count.svg">
-<br>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shambashib20&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true&rank_icon=github" height="170" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shambashib20&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shambashib20&theme=tokyo-night&hide_border=true&area=true&area_color=1e88e5" width="95%" />
+</p>
 <br>
 
 ## 🚀 About Me
