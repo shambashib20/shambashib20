@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 346" width="760" height="346">
+  <defs>
+    <style>
+      @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+      @keyframes show  { from{opacity:0} to{opacity:1} }
+      .a1  { animation: show .01s  0.4s both }
+      .a2  { animation: show .01s  1.2s both }
+      .a3  { animation: show .01s  2.1s both }
+      .a4  { animation: show .01s  2.9s both }
+      .a5  { animation: show .01s  3.8s both }
+      .a6  { animation: show .01s  4.6s both }
+      .a7  { animation: show .01s  5.5s both }
+      .a8  { animation: show .01s  6.3s both }
+      .a9  { animation: show .01s  7.1s both }
+      .a10 { animation: show .01s  7.9s both }
+      .cur { animation: blink 1s 8.0s infinite }
+      text { font-family: 'Courier New', Courier, monospace; font-size: 14px; }
+    </style>
+  </defs>
+
+  <!-- Window background -->
+  <rect width="760" height="346" rx="11" fill="#0d1117"/>
+
+  <!-- Title bar -->
+  <rect width="760" height="38" rx="11" fill="#161b22"/>
+  <rect y="19"  width="760" height="19" fill="#161b22"/>
+
+  <!-- Traffic light dots -->
+  <circle cx="22" cy="19" r="6" fill="#ff5f57"/>
+  <circle cx="42" cy="19" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="19" r="6" fill="#28c841"/>
+
+  <!-- Window title -->
+  <text x="380" y="25" text-anchor="middle" font-size="12" fill="#8b949e">shambashib20 — zsh</text>
+
+  <!-- ── Line 1: prompt + command ── -->
+  <text class="a1" x="22"  y="66"  fill="#3fb950">➜</text>
+  <text class="a1" x="38"  y="66"  fill="#58a6ff">~</text>
+  <text class="a1" x="58"  y="66"  fill="#c9d1d9">whoami</text>
+
+  <!-- ── Line 2: output ── -->
+  <text class="a2" x="22"  y="90"  fill="#f0883e" font-size="15" font-weight="bold">Shambashib Majumdar</text>
+
+  <!-- ── Line 3: prompt + command ── -->
+  <text class="a3" x="22"  y="122" fill="#3fb950">➜</text>
+  <text class="a3" x="38"  y="122" fill="#58a6ff">~</text>
+  <text class="a3" x="58"  y="122" fill="#c9d1d9">cat role.txt</text>
+
+  <!-- ── Line 4: output ── -->
+  <text class="a4" x="22"  y="146" fill="#79c0ff">Forward Deployed Engineer @ Batchship Inc</text>
+  <text class="a4" x="432" y="146" fill="#8b949e">│ 4+ YOE Full Stack</text>
+
+  <!-- ── Line 5: prompt + command ── -->
+  <text class="a5" x="22"  y="178" fill="#3fb950">➜</text>
+  <text class="a5" x="38"  y="178" fill="#58a6ff">~</text>
+  <text class="a5" x="58"  y="178" fill="#c9d1d9">echo $STACK</text>
+
+  <!-- ── Line 6: output ── -->
+  <text class="a6" x="22"  y="202" fill="#56d364" font-size="13">JS · TS · React · Next.js · Node.js · MongoDB · PostgreSQL · Docker · AWS</text>
+
+  <!-- ── Line 7: prompt + command ── -->
+  <text class="a7" x="22"  y="234" fill="#3fb950">➜</text>
+  <text class="a7" x="38"  y="234" fill="#58a6ff">~</text>
+  <text class="a7" x="58"  y="234" fill="#c9d1d9">cat currently.sh</text>
+
+  <!-- ── Line 8: output ── -->
+  <text class="a8" x="22"  y="258" font-size="13">
+    <tspan fill="#8b949e">building </tspan><tspan fill="#a5d6ff">carrier APIs</tspan><tspan fill="#8b949e"> for 50+ e-commerce clients · cross-border </tspan><tspan fill="#a5d6ff">US · China · Remote</tspan>
+  </text>
+
+  <!-- ── Line 9: prompt + command ── -->
+  <text class="a9"  x="22"  y="290" fill="#3fb950">➜</text>
+  <text class="a9"  x="38"  y="290" fill="#58a6ff">~</text>
+  <text class="a9"  x="58"  y="290" fill="#c9d1d9">open https://shambashib.in</text>
+
+  <!-- ── Line 10: output ── -->
+  <text class="a10" x="22"  y="314" font-size="13">
+    <tspan fill="#8b949e">Opening </tspan><tspan fill="#a5d6ff" text-decoration="underline">shambashib.in</tspan><tspan fill="#8b949e"> in browser... </tspan><tspan fill="#56d364">✓</tspan>
+  </text>
+
+  <!-- ── Cursor line ── -->
+  <text class="a10" x="22"  y="338" fill="#3fb950">➜</text>
+  <text class="a10" x="38"  y="338" fill="#58a6ff">~</text>
+  <text class="a10 cur" x="58" y="338" fill="#c9d1d9">█</text>
+</svg>
