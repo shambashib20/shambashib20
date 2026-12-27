@@ -1,11 +1,26 @@
-![Header](https://raw.githubusercontent.com/halfrost/halfrost/master/icons/header_.png)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Shambashib%20Majumdar&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Forward%20Deployed%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descAlign=50&descSize=20" />
+</p>
 
 # Hello Github users around the World <img src="https://media2.giphy.com/media/Lm5hxmmI6ucOQGfjKj/giphy.gif?cid=6c09b952o9xti0m387z597k2xqipch3qmqjydym98oef87ve&rid=giphy.gif&ct=s" width="30" height="30"> <img src="https://media.tenor.com/images/2adfe94e69139f3e22623b61d375a7a7/tenor.gif" width="30" height="30">
 
-<a href="https://www.shambashib.in/">
- <img src="https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="My Portfolio"/></a>
+<p align="center">
+  <a href="https://www.shambashib.in/">
+    <img src="https://img.shields.io/badge/my_portfolio-000?style=for-the-badge&logo=ko-fi&logoColor=white" alt="My Portfolio"/>
+  </a>
+  &emsp;
+  <a href="https://www.linkedin.com/in/shambashib">
+    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  &emsp;
+  <a href="mailto:shambashib.interview@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=muli&color=F70505&vCenter=true&lines=Hi!+I'm+Shambashib!;Forward+Deployed+Engineer+%40+Batchship;Full+Stack+Developer+(4+YOE);Building+carrier+integrations+at+scale!;React+%7C+Node.js+%7C+TypeScript+%7C+AWS;Cross-border+collaborator+%F0%9F%8C%8D)](https://git.io/typing-svg)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F70505&center=true&vCenter=true&width=600&lines=Hi!+I'm+Shambashib+Majumdar!+%F0%9F%91%8B;Forward+Deployed+Engineer+%40+Batchship;Full+Stack+Developer+(4%2B+YOE);Building+carrier+integrations+at+scale!;React+%7C+Node.js+%7C+TypeScript+%7C+AWS;Cross-border+collaborator+%F0%9F%8C%8D" alt="Typing SVG" />
+</p>
 
 <img src="https://profile-counter.glitch.me/shambashib20/count.svg">
 <br>
@@ -14,6 +29,12 @@
 ## 🚀 About Me
 
 > **Forward Deployed Engineer** at **Batchship Inc** (US · China · Remote) with **4+ years** of full-stack experience across MERN, carrier API integrations, and cross-border product delivery. I build scalable systems, automate freight and logistics workflows, and ship production-grade features across US and international markets.
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,python,react,nextjs,nodejs,express,tailwind&perline=8&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,firebase,docker,aws,git,github&perline=8&theme=dark" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=postman,vite,vercel,supabase,figma,vscode,notion,linux&perline=8&theme=dark" />
+</p>
 
 ---
 
@@ -184,6 +205,10 @@
 <a target="_blank" href="mailto:shambashib.interview@gmail.com"><img height="30" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
 ---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" />
+</p>
 
 ### Yo! Look at this snake eating up my contributions! <img src="https://c.tenor.com/BczFoyx41WoAAAAj/swallowed-the-mighty-ones.gif" width="30" height="30"> :
 
